@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF_Login_Selivanov_ISP-233", "WPF_Login_Selivanov_ISP-233\WPF_Login_Selivanov_ISP-233.csproj", "{A24F64DA-A1B6-4CBB-8779-5CB2F231FB87}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBinding", "DataBinding\DataBinding.csproj", "{352455DF-7CFC-4676-BCE2-48D892AD595A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A24F64DA-A1B6-4CBB-8779-5CB2F231FB87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A24F64DA-A1B6-4CBB-8779-5CB2F231FB87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A24F64DA-A1B6-4CBB-8779-5CB2F231FB87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A24F64DA-A1B6-4CBB-8779-5CB2F231FB87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{352455DF-7CFC-4676-BCE2-48D892AD595A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{352455DF-7CFC-4676-BCE2-48D892AD595A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{352455DF-7CFC-4676-BCE2-48D892AD595A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{352455DF-7CFC-4676-BCE2-48D892AD595A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B733E77F-9299-45DC-9304-36812DEFDFAD}
+	EndGlobalSection
+EndGlobal
